@@ -12,10 +12,10 @@ Remove screws from the base
 Load Cell mount - to replace the original spring bottom housing
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_204439.jpg)
 
-Top spacer/spring consisting of bolt, washer, rubber hose, washer
+Top spacer/spring consisting of bolt, washer, rubber hose, washer. The rubber hose works as a spring to give a small amount of pedal movement, to simulate brake line flex.
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_204425.jpg)
 
-Bottom spacer consisting of spacer, bolt and nut
+Bottom spacer consisting of spacer, bolt and nut. The nut should be adjusted to vary the height of the pedal.
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_204428.jpg)
 
 All mechanical components
@@ -27,7 +27,7 @@ All mechanical components
 
 
 
-Assembling into pedal. Note use of clutch spring. The original brake spring was moved across to the clutch to make the clutch feel heavier.
+Assembling into pedal. Note use of clutch spring. The original brake spring was moved across to the clutch to make the clutch feel heavier. The clutch spring is used to ensure that there is no force on the load cell when the pedal pressure is released.
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_215042.jpg)
 
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_215105.jpg)
