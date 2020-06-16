@@ -3,7 +3,7 @@ Assembly Notes
 Tested on G27, also likely to work with G25 and G29/G290
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/81XCDKEBFNL._AC_SL1500_.jpg)
 
-Load Cell amplifier
+Load Cell amplifier. Later builds did not have two variable resistors as they were found to not give any significant benefit.
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_085628.jpg)
 
 Remove screws from the base
