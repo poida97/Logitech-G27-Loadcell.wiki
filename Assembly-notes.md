@@ -3,8 +3,11 @@ Assembly Notes
 Tested on G27, also likely to work woth G25 and G29/G290
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/81XCDKEBFNL._AC_SL1500_.jpg)
 
-Remove screws from the base
+Load Cell amplifier
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_085628.jpg)
+
+Remove screws from the base
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_191352.jpg)
 
 Load Cell mount - to replace the original spring bottom housing
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_204439.jpg)
