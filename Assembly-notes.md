@@ -1,4 +1,42 @@
 Assembly Notes
 
+Tested on G27, also likely to work woth G25 and G29/G290
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/81XCDKEBFNL._AC_SL1500_.jpg)
 
+Remove screws from the base
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_085628.jpg)
+
+Load Cell mount - to replace the original spring bottom housing
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_204439.jpg)
+
+Top spacer/spring consisting of bolt, washer, rubber hose, washer
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_204425.jpg)
+
+Bottom spacer consisting of spacer, bolt and nut
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_204428.jpg)
+
+All mechanical components
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_204421.jpg)
+
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_204626.jpg)
+
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_204700.jpg)
+
+
+
+Assembling into pedal. Note use of clutch spring. The original brake spring was moved across to the clutch to make the clutch feel heavier.
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_215042.jpg)
+
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_215105.jpg)
+
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_220148.jpg)
+
+
+Completed installation. Note the original potentiometer is not connected to anything. Instead the pot wires are connected to the load cell amplifier.
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_225929.jpg)
+
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_230430.jpg)
+
+
+Load cell amp, spring bottom housing with load cell fitted, and spacer.
+![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200610_152057.jpg)
