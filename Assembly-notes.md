@@ -1,6 +1,6 @@
 Assembly Notes
 
-Tested on G27, also likely to work woth G25 and G29/G290
+Tested on G27, also likely to work with G25 and G29/G290
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/81XCDKEBFNL._AC_SL1500_.jpg)
 
 Load Cell amplifier
