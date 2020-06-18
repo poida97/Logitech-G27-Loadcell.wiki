@@ -36,6 +36,8 @@ Assembling into pedal. Note use of clutch spring. The original brake spring was 
 
 
 Completed installation. Note the original potentiometer is not connected to anything. Instead the pot wires are connected to the load cell amplifier.
+When installing the wiring, make sure to not short out wires, always insulate connections with heat-shrink. Also take care in mounting the amplifier board, as the connections can short out on the back of the board if it is mounted directly to the steel pedal base. 
+It is a good idea to glue the jumper wires in place to stop them from working loose.
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_225929.jpg)
 
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_230430.jpg)
