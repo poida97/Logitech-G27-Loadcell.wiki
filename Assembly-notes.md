@@ -53,6 +53,8 @@ The electrical connections should be made as follows:
 * Amplifier board J2 terminal Clutch not connected
 * Amplifier board J2 terminal GND to Logitech pedal harness Black wire
 
+The R_GAIN trimpot is used to adjust the amount of force needed on the pedal to produce a given output. If you install the amplifier board inside the Logitech pedal base then you will need to pull the pedal base apart in order to make further adjustments. On the other hand if you have removed the bare pedal assemblies from the base and custom installed them into your sim rig, then the trimpot adjuster might be more accessible. Either way, you should find that using a multimeter to set a resistance of about 400 Ohms will be close to what you need, and you will not need to access the adjustment again.
+
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_225929.jpg)
 
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_230430.jpg)
