@@ -55,6 +55,8 @@ The electrical connections should be made as follows:
 
 The R_GAIN trimpot is used to adjust the amount of force needed on the pedal to produce a given output. If you install the amplifier board inside the Logitech pedal base then you will need to pull the pedal base apart in order to make further adjustments. On the other hand if you have removed the bare pedal assemblies from the base and custom installed them into your sim rig, then the trimpot adjuster might be more accessible. Either way, you should find that using a multimeter to set a resistance of about 400 Ohms will be close to what you need, and you will not need to access the adjustment again.
 
+You should also keep in mind that each time that the PC is powered up, or the Logitech wheel USB cable is connected to the PC, the wheel will recalibrate itself by spinning left and right through the full range. The same is also true for the pedals, and the first time that each of the pedals are pressed and released, this calibrates the full range of each pedal. So you should make sure to push each pedal as far as you normally would when racing.
+
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_225929.jpg)
 
 ![](https://github.com/poida97/Logitech-G27-Loadcell/blob/master/IMG_20200507_230430.jpg)
