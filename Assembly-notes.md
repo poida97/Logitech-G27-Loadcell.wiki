@@ -43,7 +43,7 @@ The electrical connections should be made as follows:
 
 * Load Cell Red wire to Amplifier board J1 terminal 3.3V
 * Load Cell Black wire to Amplifier board J1 terminal  V+
-* Load Cell Red wire to Amplifier board J1 terminal  V-
+* Load Cell White wire to Amplifier board J1 terminal  V-
 * Amplifier board J1 terminal GND not connected.
 
 * Amplifier board J2 terminal 3.3V to Logitech pedal harness Red wire
